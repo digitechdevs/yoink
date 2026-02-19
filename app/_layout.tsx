@@ -19,6 +19,13 @@ export default function RootLayout() {
           //   sheetGrabberVisible: true,
         }}
       />
+      <Stack.Screen
+        name="users"
+        options={{
+          title: "Our Users",
+          headerBackButtonDisplayMode: "minimal",
+        }}
+      />
     </Stack>
   );
 }
